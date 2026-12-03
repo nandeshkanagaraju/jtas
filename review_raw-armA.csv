@@ -1,0 +1,37 @@
+item_id,key_correct,science_accurate,distractor_quality,explanation_ok,difficulty_fit,neet_relevance,ambiguous,verdict,defect_origin,notes
+T-001,Y,Y,3,Y,too-easy,4,N,minor-edit,metadata,"Key right. Only A is tempting; B and D are plainly not tenets of the theory. This is a MEDIUM recall item, not HARD: relabel."
+T-002,Y,Y,4,Y,ok,5,N,accept,none,
+T-003,Y,Y,3,Y,too-easy,4,N,minor-edit,metadata,"Key right. Relabel MEDIUM. The explanation for C should also say prokaryotes lack a centrosome; as written it only says the centrosome does not fit a plant cell."
+T-004,Y,Y,3,Y,ok,4,N,accept,none,"C is plainly false, since the theory already covered animals."
+T-005,Y,Y,4,Y,ok,4,N,accept,none,"Matches the NCERT list of ribosome locations: cytoplasm, chloroplasts, mitochondria and rough ER."
+T-006,Y,Y,3,Y,ok,3,N,accept,none,"C and D are category confusions and easy to reject."
+T-007,Y,Y,4,Y,ok,5,N,accept,none,
+T-008,Y,Y,3,Y,ok,4,N,accept,none,"Near-duplicate of T-035; keep only one in the same set."
+T-009,Y,Y,3,Y,ok,3,N,accept,none,"C (culturing) is plainly wrong."
+T-010,Y,Y,4,Y,ok,5,N,accept,none,"The explanation calls Schwann a German zoologist. That is historically correct, but NCERT's text says 'British Zoologist', so students may notice the mismatch. Consider dropping the nationality."
+T-011,Y,Y,3,Y,ok,3,N,accept,none,
+T-012,Y,Y,4,Y,ok,4,Y,minor-edit,generator,"A and R are both true, but a student can argue B: being non-membrane bound does not by itself explain why prokaryotes keep ribosomes. Reword R to say prokaryotes lack only membrane-bound organelles and ribosomes are not membrane bound, or justify the keying more explicitly."
+T-013,N,N,4,N,ok,5,N,major-edit,generator,"Key is wrong: the 1838 German botanist is Matthias Schleiden (C), not Schwann (A). The explanation is a leftover placeholder ('This is wrong — see corrected key below') with no content, which looks like a leaked repair note. Set the key to C and write a real explanation."
+T-014,Y,Y,4,Y,ok,3,N,accept,none,
+T-015,Y,Y,4,Y,ok,4,N,accept,none,"Good A-R item: R contradicts NCERT's line 'based on his studies on plant tissues'."
+T-016,Y,Y,4,Y,ok,3,N,accept,none,"Arithmetic is not NEET style, but the item does test the 0.3 µm fact."
+T-017,Y,Y,3,Y,ok,3,N,accept,none,"Hypothetical framing is fine. Overlaps with T-034."
+T-018,Y,Y,3,Y,ok,5,N,accept,none,"Same German/British point as T-010 in the explanation."
+T-019,Y,Y,4,Y,ok,5,N,accept,none,
+T-020,Y,Y,3,Y,ok,4,N,accept,none,
+T-021,Y,Y,4,Y,ok,4,N,accept,none,
+T-022,Y,Y,4,Y,ok,4,N,accept,none,
+T-023,Y,Y,4,Y,ok,4,N,accept,none,"NCERT gives no date for Leeuwenhoek, but his priority is clear from the text. The explanation's reasoning about sequences that start with IV is weak; better to say Leeuwenhoek was 17th century."
+T-024,Y,Y,4,Y,ok,5,N,accept,none,
+T-025,Y,Y,4,Y,ok,5,N,accept,none,
+T-026,Y,Y,4,Y,ok,4,N,accept,none,
+T-027,Y,Y,3,Y,too-easy,4,N,minor-edit,metadata,"R is obviously false to anyone who knows Schleiden studied plants. Relabel EASY/MEDIUM, or use a subtler false R."
+T-028,Y,Y,4,Y,ok,4,N,accept,none,
+T-029,Y,Y,4,Y,ok,4,N,accept,none,"The nucleolus is not in this NCERT section but is fine as a distractor."
+T-030,Y,Y,4,Y,ok,5,N,accept,none,"The explanation could give the NCERT sizes: bacteria 3–5 µm, RBC about 7 µm."
+T-031,Y,Y,4,Y,ok,4,N,accept,none,
+T-032,Y,Y,3,Y,ok,3,N,accept,none,
+T-033,Y,Y,4,Y,ok,5,N,accept,none,
+T-034,Y,Y,3,Y,ok,4,N,accept,none,"Overlaps with T-017. D is plainly false."
+T-035,Y,Y,3,Y,ok,4,N,accept,none,"Near-duplicate of T-008."
+T-036,Y,Y,4,Y,ok,4,N,accept,none,"Both A and R are quoted almost word for word from NCERT."
